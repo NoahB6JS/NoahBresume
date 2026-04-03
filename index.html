@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>YourName — CS & AI Developer</title>
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;700;800&family=DM+Mono:ital,wght@0,300;0,400;1,300&display=swap" rel="stylesheet">
+</head>
+<body>
+
+  <!-- Custom cursor -->
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Noise overlay -->
+  <div class="noise"></div>
+
+  <!-- NAV -->
+  <nav id="nav">
+    <div class="nav-logo">YN<span class="accent">.</span></div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-status">
+      <span class="status-dot"></span>
+      Open to opportunities
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <canvas id="heroCanvas"></canvas>
+
+    <div class="hero-content">
+      <div class="hero-tag reveal-up" style="--d:0s">
+        <span>CS &amp; AI @ BNU, England</span>
+      </div>
+      <h1 class="hero-title">
+        <span class="line reveal-up" style="--d:0.1s">Your</span>
+        <span class="line reveal-up" style="--d:0.2s">Name<span class="accent">.</span></span>
+      </h1>
+      <p class="hero-sub reveal-up" style="--d:0.35s">
+        Building intelligent systems &amp; beautiful interfaces.<br>
+        Computer Science &amp; AI student turning ideas into code.
+      </p>
+      <div class="hero-cta reveal-up" style="--d:0.5s">
+        <a href="#projects" class="btn-primary">View Work</a>
+        <a href="#contact" class="btn-ghost">Get in Touch</a>
+      </div>
+    </div>
+
+    <div class="hero-scroll-hint reveal-up" style="--d:0.8s">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+
+    <!-- Floating 3D object container (Three.js renders here) -->
+    <div class="hero-3d" id="hero3d"></div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="section-label">/ About</div>
+    <div class="about-grid">
+      <div class="about-text">
+        <h2 class="section-title scroll-reveal">Who I Am</h2>
+        <p class="scroll-reveal">
+          I'm a Computer Science &amp; AI student at BNU, England — obsessed with the intersection of machine intelligence and design. I build things that think, look good, and actually work.
+        </p>
+        <p class="scroll-reveal">
+          From neural networks to sleek web interfaces, I care deeply about craft. When I'm not writing code, I'm probably reverse-engineering how something works, or learning something new just because it's interesting.
+        </p>
+        <div class="skills-grid scroll-reveal">
+          <div class="skill-chip">Python</div>
+          <div class="skill-chip">JavaScript</div>
+          <div class="skill-chip">React</div>
+          <div class="skill-chip">Machine Learning</div>
+          <div class="skill-chip">C++</div>
+          <div class="skill-chip">SQL</div>
+          <div class="skill-chip">Git</div>
+          <div class="skill-chip">Three.js</div>
+          <div class="skill-chip">Node.js</div>
+          <div class="skill-chip">TensorFlow</div>
+        </div>
+      </div>
+      <div class="about-visual scroll-reveal">
+        <div class="about-card">
+          <div class="card-number">01</div>
+          <div class="card-stat">Projects<br><strong>Completed</strong></div>
+          <div class="card-value counter" data-target="12">0</div>
+        </div>
+        <div class="about-card">
+          <div class="card-number">02</div>
+          <div class="card-stat">Years<br><strong>Coding</strong></div>
+          <div class="card-value counter" data-target="4">0</div>
+        </div>
+        <div class="about-card">
+          <div class="card-number">03</div>
+          <div class="card-stat">Cups of<br><strong>Coffee</strong></div>
+          <div class="card-value counter" data-target="∞">0</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section class="projects" id="projects">
+    <div class="section-label">/ Projects</div>
+    <h2 class="section-title scroll-reveal">Selected Work</h2>
+
+    <div class="projects-grid">
+
+      <article class="project-card scroll-reveal" data-index="01">
+        <div class="project-img" style="--c: #00f5a0;">
+          <div class="project-icon">⚙️</div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-tag">Machine Learning</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3>AI Image Classifier</h3>
+          <p>A convolutional neural network built from scratch in Python/TensorFlow that classifies images across 10 categories with 94% accuracy.</p>
+          <div class="project-stack">
+            <span>Python</span><span>TensorFlow</span><span>NumPy</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub →</a>
+            <a href="#" class="proj-link">Live Demo →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card scroll-reveal" data-index="02">
+        <div class="project-img" style="--c: #ff6b35;">
+          <div class="project-icon">🌐</div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-tag">Web Dev</span>
+            <span class="project-year">2024</span>
+          </div>
+          <h3>Real-Time Chat App</h3>
+          <p>Full-stack messaging application with WebSocket support, user authentication, and end-to-end message encryption.</p>
+          <div class="project-stack">
+            <span>Node.js</span><span>Socket.io</span><span>React</span><span>MongoDB</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub →</a>
+            <a href="#" class="proj-link">Live Demo →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card scroll-reveal" data-index="03">
+        <div class="project-img" style="--c: #a78bfa;">
+          <div class="project-icon">🤖</div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-tag">AI / NLP</span>
+            <span class="project-year">2023</span>
+          </div>
+          <h3>Sentiment Analyser</h3>
+          <p>NLP pipeline that analyses product reviews and social media posts, visualising trends with an interactive dashboard.</p>
+          <div class="project-stack">
+            <span>Python</span><span>NLTK</span><span>Flask</span><span>Chart.js</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card scroll-reveal" data-index="04">
+        <div class="project-img" style="--c: #facc15;">
+          <div class="project-icon">📊</div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-tag">Data Science</span>
+            <span class="project-year">2023</span>
+          </div>
+          <h3>Stock Price Predictor</h3>
+          <p>LSTM-based model trained on historical data to predict short-term stock movements with visual backtesting output.</p>
+          <div class="project-stack">
+            <span>Python</span><span>Keras</span><span>Pandas</span><span>Matplotlib</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card scroll-reveal" data-index="05">
+        <div class="project-img" style="--c: #38bdf8;">
+          <div class="project-icon">🎮</div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-tag">Game Dev / AI</span>
+            <span class="project-year">2023</span>
+          </div>
+          <h3>Pathfinding Visualiser</h3>
+          <p>Interactive web app demonstrating A*, Dijkstra and BFS algorithms with animated step-by-step visualisation on a live grid.</p>
+          <div class="project-stack">
+            <span>JavaScript</span><span>HTML Canvas</span><span>CSS</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub →</a>
+            <a href="#" class="proj-link">Live Demo →</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="project-card scroll-reveal" data-index="06">
+        <div class="project-img" style="--c: #f43f5e;">
+          <div class="project-icon">🔐</div>
+        </div>
+        <div class="project-info">
+          <div class="project-meta">
+            <span class="project-tag">Security</span>
+            <span class="project-year">2022</span>
+          </div>
+          <h3>Password Manager CLI</h3>
+          <p>Command-line password manager with AES-256 encryption, master password hashing and clipboard integration.</p>
+          <div class="project-stack">
+            <span>Python</span><span>Cryptography</span><span>SQLite</span>
+          </div>
+          <div class="project-links">
+            <a href="#" class="proj-link">GitHub →</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="section-label">/ Contact</div>
+    <div class="contact-inner">
+      <h2 class="section-title scroll-reveal">Let's Build<br>Something<span class="accent">.</span></h2>
+      <p class="contact-sub scroll-reveal">Open to internships, placements, collab projects, or just a chat about cool tech.</p>
+      <a href="mailto:your@email.com" class="contact-email scroll-reveal">your@email.com</a>
+
+      <div class="socials scroll-reveal">
+        <a href="https://github.com/yourusername" target="_blank" class="social-link" aria-label="GitHub">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61-.546-1.385-1.335-1.755-1.335-1.755-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 21.795 24 17.295 24 12c0-6.63-5.37-12-12-12"/></svg>
+          GitHub
+        </a>
+        <a href="https://linkedin.com/in/yourusername" target="_blank" class="social-link" aria-label="LinkedIn">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+          LinkedIn
+        </a>
+        <a href="https://twitter.com/yourusername" target="_blank" class="social-link" aria-label="Twitter/X">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-4.714-6.231-5.401 6.231H2.744l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/></svg>
+          Twitter/X
+        </a>
+        <a href="https://instagram.com/yourusername" target="_blank" class="social-link" aria-label="Instagram">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+          Instagram
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <span>© 2025 YourName. Designed & Built from scratch.</span>
+    <span>CS &amp; AI @ BNU</span>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
